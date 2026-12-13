@@ -1,21 +1,27 @@
+# Network Information Script
 
-# nic Innfo Script
+A PowerShell script that displays network configuration information of a Windows computer.
 
-This is a simple PowerShell script that shows network information about the computer.
-## what does the script doo?
+## Features
 
-- Shows IP address
-- Shows network adapters
-- Shows DNS information
+- Computer name
+- Network adapters
+- Adapter status and MAC addresses
+- IP addresses
+- Default gateway
+- DNS servers
+- Default network routes
 
-## how to use
+## Requirements
 
-1. Download the file nic-info.ps1.
-2. Open PowerShell.
-3. Go to the folder with the script.
-4. Run this command:
+- Windows 10 or Windows 11
+- PowerShell
 
-powershell -ExecutionPolicy Bypass -File .\nic-info.ps1
-## authorr,
+## Usage
 
-Student
+1. Open PowerShell in the project directory.
+2. Run:
+
+   ```powershell
+   .\nic-info.ps1
+   ```
